@@ -1,0 +1,16 @@
+name: Orbit or layout discrepancy
+description: Report reproducible symbolic circular word behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: word
+    attributes:
+      label: Six-letter word, reflection mode and draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed orbit, canonical, browser and viewport
+    validations:
+      required: true
