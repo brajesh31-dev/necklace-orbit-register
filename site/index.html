@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Necklace Orbit Register — circular sequences and equivalence</title>
+<meta name="description" content="Explore exact rotation and reflection orbits of six symbolic colored beads.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/necklace-orbit-register/"><link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to orbit bench</a>
+<header><span>NECKLACE / ORBIT REGISTER</span><span>SYMMETRY STUDIES · PLATE 09</span></header>
+<main><section class="intro"><div><p class="label">SIX BEADS / THREE SYMBOLS</p>
+<h1>Turn the ring.<br>Keep the pattern.</h1><p>Declare six symbolic colored beads A, B and C.
+Find every distinct arrangement reachable by rotation, or rotation and reflection.
+Inspect its canonical representative and exact stabilizer count. This is abstract symmetry arithmetic.</p></div>
+<img src="./art/register.svg" alt="Original six-bead circle illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / ORBIT REGISTER</p>
+<div class="plots"><figure><figcaption>Applied input ring</figcaption>
+<svg id="graph" viewBox="0 0 200 200" role="img" aria-label="Applied symbolic ring"></svg></figure>
+<figure><figcaption>Canonical applied ring</figcaption>
+<svg id="canonical" viewBox="0 0 200 200" role="img" aria-label="Canonical symbolic ring"></svg></figure>
+<figure><figcaption>Draft input ring</figcaption>
+<svg id="draft-graph" viewBox="0 0 200 200" role="img" aria-label="Draft symbolic ring"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / ALL DISTINCT ARRANGEMENTS</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable orbit arrangements">
+<table><caption>Lexicographic orbit order; first row is canonical</caption>
+<thead><tr><th scope="col">Index</th><th scope="col">Word</th><th scope="col">Bead sequence</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p>Bead position 1 starts at the top and positions increase clockwise. Letters label every bead.
+Canonical means lexicographically smallest word, not a privileged physical direction.</p></section>
+<aside><p class="label">BEAD CONTROL / DRAFT</p><p>Choose A, B or C for each of six ordered positions.</p>
+<div id="beads" class="bead-controls"></div>
+<label class="check"><input type="checkbox" id="mirror"> Include reflections</label>
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study sequences</h2><div id="presets" class="presets"></div>
+<p>With reflection off, only cyclic rotations count. With reflection on, reverse order and its rotations also count.
+Apply a changed draft, Undo or Reset. The orbit lists distinct words, not twelve separate operations.</p></aside></div>
+<section class="notes"><h2>Read the symmetry</h2><p>Reference: <a href="https://math.mit.edu/~rstan/algcomb/algcomb.pdf">MIT algebraic combinatorics notes on necklaces</a>.
+An orbit contains distinct results of the chosen symmetry operations. A stabilizer counts operations leaving
+the word unchanged. Their sizes multiply to the group size.</p></section></main>
+<footer>Independent combinatorics education · symbolic colored beads · no stored data</footer>
+<script type="module" src="./app.mjs"></script></body></html>
